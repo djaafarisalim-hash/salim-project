@@ -1,0 +1,6 @@
+{
+  "name": "Vita Style",
+  "description": "كاشف منتجات احترافي بالكاميرا، ماسح باركود مباشر، وتحليل ذكي للصور مع تحديثات فورية للهواتف.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
